@@ -1,0 +1,51 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #f0f0f0;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #00ffc8;
+  margin-bottom: 40px;
+}
+
+section {
+  margin-bottom: 60px;
+}
+
+h2 {
+  color: #00ff99;
+  margin-bottom: 10px;
+}
+
+.filme {
+  margin-bottom: 40px;
+}
+
+.filme h3 {
+  color: #ffd700;
+  margin-top: 20px;
+}
+
+iframe {
+  width: 100%;
+  max-width: 560px;
+  height: 315px;
+  border: none;
+  margin-top: 10px;
+}
+
+.bem-avaliados {
+  border-left: 5px solid #00ff99;
+  padding-left: 15px;
+}
+
+.mal-avaliados {
+  border-left: 5px solid #ff4444;
+  padding-left: 15px;
+}
+
+  
